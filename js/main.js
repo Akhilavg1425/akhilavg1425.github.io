@@ -79,8 +79,8 @@
   if (atlasEl && dataEl && window.L) {
     var places = JSON.parse(dataEl.textContent);
     var map = L.map(atlasEl, { scrollWheelZoom: false, worldCopyJump: true, zoomSnap: 0.5 });
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap contributors &copy; CARTO', subdomains: 'abcd', maxZoom: 12
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Basemap &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors', maxZoom: 12
     }).addTo(map);
     var list = document.getElementById('atlasList');
     var markers = {};
