@@ -1,284 +1,535 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Akhila Vattaluri Gangireddigari · GIS, Cartography and Spatial Analysis</title>
-<meta name="description" content="Portfolio of Akhila Vattaluri Gangireddigari, GIS M.S. student at UW–Madison: cartography, spatial analysis, remote sensing and interactive web maps.">
-<meta property="og:title" content="Akhila Vattaluri Gangireddigari · GIS Portfolio">
-<meta property="og:description" content="Cartography, spatial analysis, remote sensing and interactive web maps.">
-<meta property="og:image" content="https://akhilavg1425.github.io/assets/img/losing-the-ash.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%231d3557' stroke-width='2.5'/%3E%3Cpath d='M16 2v28M2 16h28' stroke='%23c0432e' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akhila Vattaluri Gangireddigari | GIS &amp; Web Mapping Portfolio</title>
+  <meta name="description" content="GIS portfolio of Akhila Vattaluri Gangireddigari: interactive web maps, remote sensing, and cartographic design. M.S. GIS, University of Wisconsin–Madison.">
+  <meta property="og:title" content="Akhila Vattaluri Gangireddigari | GIS Portfolio">
+  <meta property="og:description" content="Interactive web maps, remote sensing, and cartographic design.">
+  <meta property="og:image" content="https://akhilavg1425.github.io/img/losing-the-ash.jpg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link href="css/style.css" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
 
-<a class="skip" href="#work">Skip to projects</a>
+<a class="visually-hidden-focusable skip-link" href="#main">Skip to content</a>
 
-<header class="topbar">
-  <a class="brand" href="#top">A. Vattaluri Gangireddigari</a>
-  <nav aria-label="Main">
-    <a href="#work">Work</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+<!-- ================= NAVBAR ================= -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="#top">Akhila VG <span>/ GIS Portfolio</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+            aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navLinks">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#atlas">Atlas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cartography">Cartography</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Web Maps</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-wine btn-sm nav-cv" href="files/Akhila_VG_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <svg class="contours" aria-hidden="true" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice"></svg>
-    <div class="hero-inner">
-      <p class="coord">43.0731° N · 89.4012° W · Madison, Wisconsin</p>
-      <h1>Akhila Vattaluri<br>Gangireddigari</h1>
-      <p class="lede">GIS M.S. student at the University of Wisconsin–Madison. I build maps and spatial analyses: cartographic design, remote sensing, spatial statistics in R and Python, and interactive web maps with Leaflet, D3 and Mapbox.</p>
-      <div class="hero-links">
-        <a class="btn primary" href="#work">See the work</a>
-        <a class="btn" href="mailto:akhilareddyvg@gmail.com">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/akhila-reddy1425" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/Akhilavg1425" target="_blank" rel="noopener">GitHub</a>
+<!-- ================= HERO ================= -->
+<header id="top" class="hero">
+  <div class="container position-relative">
+    <div class="row">
+      <div class="col-xl-8 col-lg-9">
+        <p class="eyebrow">GIS · Remote Sensing · Web Mapping</p>
+        <h1 class="hero-name">Akhila Vattaluri <strong>Gangireddigari</strong></h1>
+        <p class="hero-sub">M.S. Geographic Information Systems · University of Wisconsin–Madison</p>
+        <p class="hero-bio">
+          I make maps that turn messy spatial data into something people can read and act on.
+          I spent four years in India mapping mining operations and coastal erosion.
+          Now I study urban heat, sea level rise and GeoAI at UW–Madison, build interactive <strong>D3.js</strong>, <strong>Leaflet</strong> and <strong>Mapbox</strong> maps, and work on Wisconsin's statewide GIS.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mb-4">
+          <a href="#research" class="btn btn-wine btn-lg">View my work</a>
+          <a href="files/Akhila_VG_CV.pdf" class="btn btn-outline-light-wine btn-lg" target="_blank" rel="noopener">Download CV</a>
+        </div>
+        <ul class="hero-links list-unstyled d-flex flex-wrap gap-2 mb-0">
+          <li><a class="pill" href="mailto:akhilareddyvg@gmail.com">akhilareddyvg@gmail.com</a></li>
+          <li><a class="pill" href="https://www.linkedin.com/in/akhila-reddy1425" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="pill" href="https://github.com/Akhilavg1425" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+  <div class="coord-badge d-none d-md-block" aria-hidden="true">43.0731° N, 89.4012° W<br>Madison, Wisconsin</div>
+</header>
 
-  <!-- WORK -->
-  <section id="work" class="section">
-    <div class="section-head">
-      <p class="kicker">01 · Selected work</p>
-      <h2>Projects</h2>
+<!-- ================= STATS ================= -->
+<section class="stats" aria-label="Highlights">
+  <div class="container">
+    <div class="row g-0 text-center">
+      <div class="col-6 col-md-3 stat"><span class="stat-num" data-count="5" data-suffix="+">5+</span><span class="stat-label">Years in GIS</span></div>
+      <div class="col-6 col-md-3 stat"><span class="stat-num" data-count="16604">16,604</span><span class="stat-label">Hectares analyzed</span></div>
+      <div class="col-6 col-md-3 stat"><span class="stat-num" data-count="95" data-suffix="%">95%</span><span class="stat-label">Erosion mapping accuracy</span></div>
+      <div class="col-6 col-md-3 stat"><span class="stat-num" data-count="11">11</span><span class="stat-label">Live projects</span></div>
     </div>
+  </div>
+</section>
 
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button class="chip active" data-filter="all" aria-pressed="true">All</button>
-      <button class="chip" data-filter="web" aria-pressed="false">Interactive Web Maps</button>
-      <button class="chip" data-filter="analysis" aria-pressed="false">Spatial Analysis</button>
-      <button class="chip" data-filter="rs" aria-pressed="false">Remote Sensing</button>
-      <button class="chip" data-filter="carto" aria-pressed="false">Cartographic Design</button>
+<main id="main">
+
+<!-- ================= PROJECT ATLAS ================= -->
+<section id="atlas" class="section atlas-section">
+  <div class="container">
+    <p class="section-label">Project Atlas</p>
+    <h2 class="section-title">Where my maps <em>go</em></h2>
+    <p class="section-sub">Every project is about a place. Click a pin to preview the work, or use the list.</p>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-8 reveal"><div id="atlasMap" class="atlas-map" role="region" aria-label="World map of project locations"></div></div>
+      <div class="col-lg-4 reveal">
+        <ol class="atlas-list list-unstyled mb-0" id="atlasList"></ol>
+      </div>
     </div>
+  </div>
+  <script type="application/json" id="atlasData">[{"key": "ash", "lat": 43.09, "lng": -89.38, "title": "Losing the Ash", "place": "Madison, Wisconsin"}, {"key": "geoai", "lat": 43.055, "lng": -89.43, "title": "GeoAI Urban Equity", "place": "Madison, Wisconsin"}, {"key": "coast", "lat": 25.79, "lng": -80.2, "title": "The Coastline Is Moving", "place": "Miami-Dade, Florida"}, {"key": "ghost", "lat": 35.85, "lng": -75.88, "title": "Ghost Forest", "place": "Alligator River NWR, North Carolina"}, {"key": "astro", "lat": 28.573, "lng": -80.649, "title": "AstroJourneys", "place": "Kennedy Space Center, Florida"}, {"key": "tech", "lat": 39.83, "lng": -98.58, "title": "Tech Vitality Index", "place": "60 U.S. counties"}, {"key": "fire", "lat": 56.0, "lng": -106.0, "title": "Burning Earth", "place": "2023 fire season, led by Canada"}, {"key": "quake", "lat": 35.7, "lng": 139.7, "title": "Global Earthquake Monitor", "place": "Pacific Ring of Fire"}, {"key": "plastic", "lat": 32.0, "lng": -145.0, "title": "Plastic Planet", "place": "Great Pacific garbage patch"}, {"key": "cyano", "lat": 51.5, "lng": -0.12, "title": "Cyanotype", "place": "After Anna Atkins, England, 1843"}]</script>
+</section>
 
-    <div class="grid" id="project-grid">
-
-      <article class="card featured" data-cats="analysis rs">
-        <a class="thumb" href="https://akhilavg1425.github.io/eab-canopy-heat-madison/"><img src="assets/img/losing-the-ash.jpg" alt="Hexagon map of street canopy change across Madison, 2016 to 2024" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Spatial Analysis · Remote Sensing</p>
-          <h3>Losing the Ash</h3>
-          <p>Did emerald ash borer tree removal warm Madison? Ash loss alone did not, but net street-canopy loss did: about 0.20 °C of relative warming per percentage point lost, across 665 hexagons and four Landsat scenes.</p>
-          <p class="tools">R · terra · sf · spatial lag/error · GWR · random forest · Landsat LST</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/eab-canopy-heat-madison/">Live report</a><a href="https://github.com/Akhilavg1425/eab-canopy-heat-madison">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card featured" data-cats="carto analysis">
-        <a class="thumb" href="https://storymaps.arcgis.com/stories/9032782d783f4d88add73c72576cb456"><img src="assets/img/coastline-is-moving.jpg" alt="Bivariate legend crossing land flooded at 2 feet with population growth" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Cartographic Design · Spatial Analysis</p>
-          <h3>The Coastline Is Moving</h3>
-          <p>An ArcGIS StoryMap on Miami-Dade growing toward the water. A bivariate map of tract growth and land flooded at 2 ft finds 19 fast-growing, flood-exposed tracts home to about 86,000 people.</p>
-          <p class="tools">ArcGIS Pro · ArcGIS StoryMaps · NOAA SLR · Census ACS · value-by-alpha</p>
-          <div class="links"><a href="https://storymaps.arcgis.com/stories/9032782d783f4d88add73c72576cb456">View StoryMap</a></div>
-        </div>
-      </article>
-
-      <article class="card featured" data-cats="carto web">
-        <a class="thumb" href="https://akhilavg1425.github.io/cyanotype/"><img src="assets/img/cyanotype.jpg" alt="Cyanotype-style basemap mockup in Prussian blue with white roads and labels" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Cartographic Design · Web Map</p>
-          <h3>Cyanotype</h3>
-          <p>A Mapbox basemap styled as a sun print. With one hue, all contrast comes from value, line weight and texture. A scrolling explainer walks from the inspiration board to the live map.</p>
-          <p class="tools">Mapbox Studio · Mapbox GL JS · ScrollMap</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/cyanotype/">Live demo</a><a href="https://github.com/Akhilavg1425/cyanotype">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card featured" data-cats="carto rs">
-        <a class="thumb" href="https://akhilavg1425.github.io/ghost-forest-analysis/ghost-forest-poster.pdf"><img src="assets/img/ghost-forest.jpg" alt="Poster map of tree mortality periods in Alligator River National Wildlife Refuge" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Cartographic Design · Remote Sensing</p>
-          <h3>Ghost Forest</h3>
-          <p>A 22 × 34 in poster mapping tree mortality and inland wetland spread in Alligator River National Wildlife Refuge, North Carolina, from 2006 to 2024.</p>
-          <p class="tools">Global Forest Change · NAIP · NC Wetlands Mapping Program</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/ghost-forest-analysis/ghost-forest-poster.pdf">Poster (PDF)</a><a href="https://github.com/Akhilavg1425/ghost-forest-analysis">Repo</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cats="analysis web">
-        <a class="thumb" href="https://akhilavg1425.github.io/geoai-urban-equity/"><img src="assets/img/geoai.jpg" alt="Choropleth of a street-view Neighborhood Quality Index for Madison neighborhoods" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Spatial Analysis · Web Map · Team project</p>
-          <h3>GeoAI Urban Equity</h3>
-          <p>A pipeline for auditing street-view AI scores against census equity data, from road-network sampling and Segformer features to bias tests and a Leaflet dashboard. Demonstration run on simulated scores.</p>
-          <p class="tools">Python · GeoPandas · statsmodels · Folium · Leaflet</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/geoai-urban-equity/">Live demo</a><a href="https://github.com/Akhilavg1425/geoai-urban-equity">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cats="web analysis">
-        <a class="thumb" href="https://akhilavg1425.github.io/Tech-vitality-map/"><img src="assets/img/tech-vitality.jpg" alt="Dark U.S. county map with a ranked bar chart of median income" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Interactive Web Map</p>
-          <h3>Tech Vitality Index</h3>
-          <p>County explorer for income, education, tech employment, broadband and unemployment, with a linked top-20 ranking.</p>
-          <p class="tools">D3.js · TopoJSON · ACS · BLS</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/Tech-vitality-map/">Live demo</a><a href="https://github.com/Akhilavg1425/Tech-vitality-map">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cats="web">
-        <a class="thumb" href="https://akhilavg1425.github.io/earthquake-dashboard/"><img src="assets/img/earthquake.jpg" alt="Earthquake points and plate boundaries with a statistics panel" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Interactive Web Map</p>
-          <h3>Global Earthquake Monitor</h3>
-          <p>Live USGS feed for the past 30 days, with marker, heatmap and cluster views, plate boundaries, filters and a day-by-day animation.</p>
-          <p class="tools">Leaflet · USGS API · Chart.js</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/earthquake-dashboard/">Live demo</a><a href="https://github.com/Akhilavg1425/earthquake-dashboard">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cats="web">
-        <a class="thumb" href="https://akhilavg1425.github.io/burning-earth/"><img src="assets/img/burning-earth.jpg" alt="World map of wildfire risk in orange and red" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Interactive Web Map · Data story</p>
-          <h3>Burning Earth</h3>
-          <p>A scrolling D3 story about the 2023 wildfire season, with a switchable world choropleth and burned area by continent.</p>
-          <p class="tools">D3.js · TopoJSON</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/burning-earth/">Live demo</a><a href="https://github.com/Akhilavg1425/burning-earth">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cats="web">
-        <a class="thumb" href="https://akhilavg1425.github.io/Plastic-Planet/"><img src="assets/img/plastic-planet.jpg" alt="World map of mismanaged plastic waste with a country ranking" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Interactive Web Map</p>
-          <h3>Plastic Planet</h3>
-          <p>Where plastic waste ends up: mismanaged waste, per-capita waste, ocean risk and recycling rate by country.</p>
-          <p class="tools">D3.js · Our World in Data · OECD</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/Plastic-Planet/">Live demo</a><a href="https://github.com/Akhilavg1425/Plastic-Planet">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cats="web carto">
-        <a class="thumb" href="https://akhilavg1425.github.io/astrojourneys-giant-leaps/"><img src="assets/img/astrojourneys.jpg" alt="Map of NASA centers beside a mission timeline and distance tracker" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Interactive Web Map · Team project</p>
-          <h3>AstroJourneys: Giant Leaps</h3>
-          <p>NASA human spaceflight from 1958 to Artemis II, on a hand-coded Albers projection with a log-scale distance tracker.</p>
-          <p class="tools">JavaScript · SVG · Albers equal-area</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/astrojourneys-giant-leaps/">Live demo</a><a href="https://github.com/Akhilavg1425/astrojourneys-giant-leaps">Code</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cats="web">
-        <a class="thumb" href="https://akhilavg1425.github.io/d3-life-expectancy-map/"><img src="assets/img/life-expectancy.jpg" alt="U.S. state choropleth of life expectancy with a bar chart" loading="lazy"></a>
-        <div class="body">
-          <p class="tag">Interactive Web Map · Lab</p>
-          <h3>U.S. Life Expectancy</h3>
-          <p>Coordinated D3 choropleth and ranked bar chart of life expectancy by state.</p>
-          <p class="tools">D3.js · TopoJSON</p>
-          <div class="links"><a href="https://akhilavg1425.github.io/d3-life-expectancy-map/">Live demo</a><a href="https://github.com/Akhilavg1425/d3-life-expectancy-map">Code</a></div>
-        </div>
-      </article>
-
+<!-- ================= RESEARCH ================= -->
+<section id="research" class="section">
+  <div class="container">
+    <p class="section-label">Spatial Analysis</p>
+    <h2 class="section-title">Research <em>Projects</em></h2>
+    <p class="section-sub">Graduate projects that pair remote sensing and census data with spatial statistics. Preview each one here or open the full report.</p>
+    <div class="row g-4">
+      <div class="col-md-6 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="ash" aria-label="Preview Losing the Ash: Did Tree Removal Warm Madison?">
+            <img src="img/losing-the-ash.jpg" alt="Hexagon map of street canopy change across Madison" loading="lazy" width="800" height="500">
+            <span class="card-cat">Spatial analysis · R</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">Losing the Ash: Did Tree Removal Warm Madison?</h3>
+            <p class="card-desc">Emerald ash borer removals vs. Landsat surface temperature in 665 hexagons. Net street-canopy loss, not ash loss alone, tracked relative warming.</p>
+            <div class="tags"><span>R</span><span>terra · sf</span><span>Spatial lag / GWR</span><span>Random forest</span><span>Landsat LST</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="ash">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/eab-canopy-heat-madison/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/eab-canopy-heat-madison" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="geoai" aria-label="Preview GeoAI Urban Equity Analyzer">
+            <img src="img/geoai.jpg" alt="Neighborhood Quality Index choropleth for Madison" loading="lazy" width="800" height="500">
+            <span class="card-cat">GeoAI · Python · Team</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">GeoAI Urban Equity Analyzer</h3>
+            <p class="card-desc">A pipeline for auditing street-view AI scores against census equity data, from road-network sampling and Segformer features to bias tests and a Leaflet dashboard.</p>
+            <div class="tags"><span>Python</span><span>GeoPandas</span><span>statsmodels</span><span>Folium</span><span>Leaflet</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="geoai">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/geoai-urban-equity/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/geoai-urban-equity" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="section alt">
-    <div class="section-head">
-      <p class="kicker">02 · Toolkit</p>
-      <h2>Skills</h2>
+<!-- ================= CARTOGRAPHY ================= -->
+<section id="cartography" class="section section-alt">
+  <div class="container">
+    <p class="section-label">Cartographic Design</p>
+    <h2 class="section-title">Maps &amp; <em>Stories</em></h2>
+    <p class="section-sub">A StoryMap, a custom basemap and a print poster from my cartography work.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="coast" aria-label="Preview The Coastline Is Moving">
+            <img src="img/coastline-is-moving.jpg" alt="Bivariate legend of land flooded at 2 ft against population growth" loading="lazy" width="800" height="500">
+            <span class="card-cat">StoryMap · Bivariate map</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">The Coastline Is Moving</h3>
+            <p class="card-desc">Miami-Dade is growing toward the water. A value-by-alpha bivariate map finds 19 fast-growing, flood-exposed tracts home to about 86,000 people.</p>
+            <div class="tags"><span>ArcGIS Pro</span><span>ArcGIS StoryMaps</span><span>NOAA SLR</span><span>Census ACS</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="coast">Preview</button>
+            <a class="btn btn-link-wine" href="https://storymaps.arcgis.com/stories/9032782d783f4d88add73c72576cb456" target="_blank" rel="noopener">View StoryMap ↗</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="cyano" aria-label="Preview Cyanotype: A Basemap Printed in Sunlight">
+            <img src="img/cyanotype.jpg" alt="Cyanotype-style basemap in Prussian blue with white roads and labels" loading="lazy" width="800" height="500">
+            <span class="card-cat">Basemap design · Mapbox</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">Cyanotype: A Basemap Printed in Sunlight</h3>
+            <p class="card-desc">A one-hue Mapbox basemap styled as a sun print, with a scrolling explainer from inspiration board to live slippy map.</p>
+            <div class="tags"><span>Mapbox Studio</span><span>Mapbox GL JS</span><span>ScrollMap</span><span>Typography</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="cyano">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/cyanotype/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/cyanotype" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="ghost" aria-label="Preview Ghost Forest: Alligator River NWR, 2006-2024">
+            <img src="img/ghost-forest.jpg" alt="Poster map of tree mortality periods in Alligator River National Wildlife Refuge" loading="lazy" width="800" height="500">
+            <span class="card-cat">Print poster · Remote sensing</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">Ghost Forest: Alligator River NWR, 2006-2024</h3>
+            <p class="card-desc">A 22 × 34 in poster mapping tree mortality and inland wetland spread as sea level rise and storm surge kill coastal forest.</p>
+            <div class="tags"><span>Global Forest Change</span><span>NAIP</span><span>NC Wetlands Mapping</span><span>Print layout</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="ghost">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/ghost-forest-analysis/ghost-forest-poster.pdf" target="_blank" rel="noopener">Poster PDF ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/ghost-forest-analysis" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
     </div>
-    <div class="skills">
-      <div><h3>GIS platforms</h3><p>ArcGIS Pro, ArcGIS Online, ArcSDE, ModelBuilder, QGIS, ERDAS Imagine</p></div>
-      <div><h3>Remote sensing</h3><p>Landsat surface temperature, Google Earth Engine, NAIP, SAR and multispectral imagery, LiDAR, change detection</p></div>
-      <div><h3>Spatial analysis</h3><p>Regression, spatial lag and error models, GWR, Moran's I, kriging and interpolation, random forest with spatial cross-validation</p></div>
-      <div><h3>Programming</h3><p>Python (GeoPandas, Shapely, Rasterio, pandas), R (sf, terra, spdep), SQL/PostGIS, JavaScript</p></div>
-      <div><h3>Web mapping</h3><p>Leaflet, D3.js, Mapbox Studio and GL JS, Folium, GeoJSON and TopoJSON</p></div>
-      <div><h3>Cartographic design</h3><p>Adobe Illustrator, print layout, basemap styling, thematic mapping</p></div>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section">
-    <div class="section-head">
-      <p class="kicker">03 · Path</p>
-      <h2>Experience and education</h2>
+<!-- ================= INTERACTIVE PROJECTS ================= -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="section-label">Web Mapping</p>
+    <h2 class="section-title">Interactive <em>Maps</em></h2>
+    <p class="section-sub">Geovisualizations built with D3.js, Leaflet and plain JavaScript. Every one is live.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="tech" aria-label="Preview Tech Vitality Index">
+            <img src="img/tech-vitality.jpg" alt="U.S. county map with a ranked bar chart" loading="lazy" width="800" height="500">
+            <span class="card-cat">Web map · D3.js</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">Tech Vitality Index</h3>
+            <p class="card-desc">Choropleth explorer of five economic and technology measures across 60 U.S. counties, linked to a live bar chart ranking.</p>
+            <div class="tags"><span>D3.js v7</span><span>TopoJSON</span><span>ACS 2022</span><span>BLS</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="tech">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/Tech-vitality-map/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/Tech-vitality-map" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="quake" aria-label="Preview Global Earthquake Monitor">
+            <img src="img/earthquake.jpg" alt="Earthquake points and plate boundaries with a statistics panel" loading="lazy" width="800" height="500">
+            <span class="card-cat">Live data · Leaflet</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">Global Earthquake Monitor</h3>
+            <p class="card-desc">Live USGS earthquakes from the past 30 days with marker, heatmap and cluster views, plate boundaries, filters and a day-by-day animation.</p>
+            <div class="tags"><span>Leaflet</span><span>USGS API</span><span>Chart.js</span><span>GeoJSON</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="quake">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/earthquake-dashboard/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/earthquake-dashboard" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="fire" aria-label="Preview Burning Earth: The Wildfire Crisis">
+            <img src="img/burning-earth.jpg" alt="World map of wildfire risk in orange and red" loading="lazy" width="800" height="500">
+            <span class="card-cat">Scrollytelling · D3.js</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">Burning Earth: The Wildfire Crisis</h3>
+            <p class="card-desc">A scrolling D3 data story on the record 2023 wildfire season, with a switchable world choropleth and burned area by continent.</p>
+            <div class="tags"><span>D3.js v7</span><span>TopoJSON</span><span>Natural Earth</span><span>Data story</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="fire">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/burning-earth/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/burning-earth" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="plastic" aria-label="Preview Plastic Planet: Ocean Pollution">
+            <img src="img/plastic-planet.jpg" alt="World map of mismanaged plastic waste with a country ranking" loading="lazy" width="800" height="500">
+            <span class="card-cat">Environmental · D3.js</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">Plastic Planet: Ocean Pollution</h3>
+            <p class="card-desc">Plastic pollution by country with four switchable measures, a ranking of the worst offenders and a linked bubble chart.</p>
+            <div class="tags"><span>D3.js v7</span><span>World Atlas</span><span>OECD</span><span>Jambeck 2015</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="plastic">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/Plastic-Planet/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/Plastic-Planet" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card map-card h-100">
+          <button class="thumb" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="astro" aria-label="Preview AstroJourneys: Giant Leaps">
+            <img src="img/astrojourneys.jpg" alt="Map of NASA centers beside a mission timeline and distance tracker" loading="lazy" width="800" height="500">
+            <span class="card-cat">Timeline map · Team</span>
+          </button>
+          <div class="card-body">
+            <h3 class="card-title">AstroJourneys: Giant Leaps</h3>
+            <p class="card-desc">NASA human spaceflight from 1958 to Artemis II (2026) on a hand-coded Albers projection, with a log-scale distance tracker.</p>
+            <div class="tags"><span>JavaScript</span><span>SVG</span><span>Albers equal-area</span><span>No libraries</span></div>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-link-wine" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="astro">Preview</button>
+            <a class="btn btn-link-wine" href="https://akhilavg1425.github.io/astrojourneys-giant-leaps/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-link-wine" href="https://github.com/Akhilavg1425/astrojourneys-giant-leaps" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <a class="card more-card h-100" href="https://github.com/Akhilavg1425" target="_blank" rel="noopener">
+          <span class="more-inner"><span class="more-title">More on GitHub</span><span class="more-sub">Code, data and documentation for every project</span><span class="more-arrow" aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+      <div class="col-12 reveal">
+        <div class="labs-card">
+          <h3 class="skill-name mb-3">Course labs</h3>
+          <ul class="labs-list list-unstyled mb-0"><li><div><strong>Leaflet Earthquake Lab</strong><span>One month of USGS earthquakes with a time slider, depth colors and plate boundaries.</span></div><div class="lab-links"><a href="https://akhilavg1425.github.io/leaflet-earthquake-lab/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Akhilavg1425/leaflet-earthquake-lab" target="_blank" rel="noopener">Code</a></div></li><li><div><strong>U.S. Life Expectancy</strong><span>Coordinated D3 choropleth and ranked bar chart by state.</span></div><div class="lab-links"><a href="https://akhilavg1425.github.io/d3-life-expectancy-map/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Akhilavg1425/d3-life-expectancy-map" target="_blank" rel="noopener">Code</a></div></li><li><div><strong>JavaScript Fundamentals</strong><span>DOM, events and AJAX exercises for web mapping.</span></div><div class="lab-links"><a href="https://github.com/Akhilavg1425/web-mapping-js-fundamentals" target="_blank" rel="noopener">Code</a></div></li></ul>
+        </div>
+      </div>
     </div>
-    <div class="exp-wrap">
-      <ol class="timeline">
-        <li>
-          <p class="when">2026 – present · Madison, WI</p>
-          <h3>Geospatial Data Intern</h3>
-          <p class="org">State Cartographer's Office, UW–Madison</p>
-          <p>Process, validate and publish spatial data for Wisconsin's mapping programs with ArcGIS Pro and Python. Work on coordinate reference systems, geodetic control and data standards.</p>
-        </li>
-        <li>
-          <p class="when">2025 – present · Madison, WI</p>
-          <h3>Metadata Technician (part-time)</h3>
-          <p class="org">Robinson Map Library, UW–Madison</p>
-          <p>Create and check metadata for the library's cartographic and digital map collections. Help researchers find and retrieve GIS data.</p>
-        </li>
-        <li>
-          <p class="when">Aug 2021 – Mar 2023 · Vijayawada, India</p>
-          <h3>Geospatial Project Manager</h3>
-          <p class="org">Emprada Mines and Minerals</p>
-          <p>Ran spatial data pipelines in ArcSDE and ArcGIS Pro for barytes mining operations. Used SAR and multispectral data in logistics planning that saved about $50,000 a year and cut fuel use by 28%.</p>
-        </li>
-        <li>
-          <p class="when">Mar 2020 – Aug 2021 · Vijayawada, India</p>
-          <h3>GIS Analyst</h3>
-          <p class="org">Andhra Pradesh Mining Development Corporation</p>
-          <p>Kriging, interpolation and infrastructure analysis across 16 beach sand mining sites (16,604 ha). Mapped coastal erosion zones from high-resolution imagery and LiDAR with 95% accuracy.</p>
-        </li>
-        <li>
-          <p class="when">Mar – Nov 2019 · Bengaluru, India</p>
-          <h3>GIS Research Intern</h3>
-          <p class="org">ISRO, Regional Remote Sensing Centre</p>
-          <p>Built a building-height model from satellite shadows in Cartosat-2, LISS-3/4 and WorldView-3 imagery, with 90% accuracy across 25 urban sites. Automated validation in Python.</p>
-        </li>
-        <li>
-          <p class="when">Jun – Aug 2018 · New Delhi, India</p>
-          <h3>GIS Project Intern</h3>
-          <p class="org">India Meteorological Department</p>
-          <p>Mapped total column ozone over India from satellite data checked against Dobson spectrophotometer measurements.</p>
-        </li>
-      </ol>
+  </div>
+</section>
 
-      <aside class="edu">
-        <h3>Education</h3>
-        <p><strong>M.S., Geographic Information Systems</strong><br>University of Wisconsin–Madison · 2025 – present</p>
-        <p><strong>M.Sc., Applied Geography</strong><br>University of Madras · 2017 – 2019</p>
-        <p><strong>B.Sc., Applied Geography</strong><br>University of Madras · 2014 – 2017</p>
-        <div id="footprint" role="img" aria-label="Map of places where Akhila has studied and worked: Madison, Chennai, Vijayawada, Bengaluru and New Delhi"></div>
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section section-alt">
+  <div class="container">
+    <p class="section-label">Expertise</p>
+    <h2 class="section-title">Technical <em>Skills</em></h2>
+    <p class="section-sub">From satellite image processing to live web maps.</p>
+    <div class="row g-3">
+      <div class="col-sm-6 col-lg-4 reveal"><div class="skill-card h-100"><h3 class="skill-name">GIS Platforms</h3><p>ArcGIS Pro · ArcMap · ArcSDE · QGIS · ERDAS Imagine · 3D Analyst · ModelBuilder · ArcGIS Online</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="skill-card h-100"><h3 class="skill-name">Remote Sensing</h3><p>Georeferencing · DEM modeling · LiDAR processing · Kriging · Multispectral classification · Coastal erosion mapping</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="skill-card h-100"><h3 class="skill-name">Web Mapping</h3><p>D3.js · Leaflet · Mapbox GL · HTML5 · CSS3 · Bootstrap · JavaScript (ES6+) · GeoJSON · TopoJSON · GitHub Pages</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="skill-card h-100"><h3 class="skill-name">Programming</h3><p>Python · GeoPandas · Rasterio · Shapely · Pandas · NumPy · Matplotlib · SQL · PostGIS</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="skill-card h-100"><h3 class="skill-name">Spatial Analysis</h3><p>Geostatistics · Interpolation · Streamflow modeling · Site suitability · Hazard mapping · Change detection</p></div></div>
+      <div class="col-sm-6 col-lg-4 reveal"><div class="skill-card h-100"><h3 class="skill-name">Design &amp; Cartography</h3><p>Adobe Illustrator · Typography and labeling · Color and visual hierarchy · Data storytelling · Technical reports</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE + CV ================= -->
+<section id="experience" class="section">
+  <div class="container">
+    <p class="section-label">Background</p>
+    <h2 class="section-title">Experience &amp; <em>Education</em></h2>
+    <p class="section-sub">From ISRO research and mining operations in India to Wisconsin's statewide GIS.</p>
+
+    <div class="row g-4 gx-lg-5">
+      <div class="col-lg-8">
+        <ol class="timeline list-unstyled">
+          <li class="reveal">
+            <p class="tl-date">2026 – Present · Madison, WI</p>
+            <h3 class="tl-role">Geospatial Data Intern</h3>
+            <p class="tl-org">State Cartographer's Office, University of Wisconsin–Madison</p>
+            <p class="tl-desc">Georeference historical maps and aerial imagery for Wisconsin's statewide GIS. Support cartographic production and check spatial datasets for quality.</p>
+          </li>
+          <li class="reveal">
+            <p class="tl-date">2025 – Present · Madison, WI</p>
+            <h3 class="tl-role">Metadata Technician (part-time)</h3>
+            <p class="tl-org">Robinson Map Library, University of Wisconsin–Madison</p>
+            <p class="tl-desc">Write and maintain metadata for cartographic and digital map collections. Help researchers find and retrieve GIS data.</p>
+          </li>
+          <li class="reveal">
+            <p class="tl-date">Aug 2021 – Mar 2023 · Vijayawada, India</p>
+            <h3 class="tl-role">Geospatial Project Manager</h3>
+            <p class="tl-org">Emprada Mines and Minerals</p>
+            <p class="tl-desc">Led spatial data pipelines for active barytes mines. Saved <strong>$50,000 a year</strong> through remote sensing logistics planning and cut CO₂ by 32 kg per ton.</p>
+          </li>
+          <li class="reveal">
+            <p class="tl-date">Mar 2020 – Aug 2021 · Vijayawada, India</p>
+            <h3 class="tl-role">GIS Analyst</h3>
+            <p class="tl-org">Andhra Pradesh Mineral Development Corporation (APMDC)</p>
+            <p class="tl-desc">Analyzed <strong>16,604 hectares</strong> of coastal mining zones with LiDAR and satellite imagery, reaching <strong>95% accuracy</strong> in coastal erosion mapping.</p>
+          </li>
+          <li class="reveal">
+            <p class="tl-date">Mar – Nov 2019 · Bengaluru, India</p>
+            <h3 class="tl-role">GIS Research Intern</h3>
+            <p class="tl-org">Indian Space Research Organisation (ISRO)</p>
+            <p class="tl-desc">Built a building height estimation model with <strong>90% accuracy</strong> across 25 urban sites, using CartoSat-2, LISS-3/4, and WorldView-3 imagery.</p>
+          </li>
+          <li class="reveal">
+            <p class="tl-date">Jun – Aug 2018 · New Delhi, India</p>
+            <h3 class="tl-role">GIS Project Intern</h3>
+            <p class="tl-org">India Meteorological Department (IMD)</p>
+            <p class="tl-desc">Mapped total column ozone across India and led a spatial air quality analysis of the Delhi region using Brewer spectrophotometer data.</p>
+          </li>
+        </ol>
+      </div>
+
+      <aside class="col-lg-4">
+        <div class="cv-card sticky-lg-top">
+          <h3 class="cv-title">Education</h3>
+          <p class="mb-1"><strong>M.S. Geographic Information Systems</strong></p>
+          <p class="text-muted-c mb-3">University of Wisconsin–Madison · 2025 – Present</p>
+          <p class="mb-1"><strong>M.Sc. Applied Geography</strong></p>
+          <p class="text-muted-c mb-3">University of Madras · 2017 – 2019</p>
+          <p class="mb-1"><strong>B.Sc. Applied Geography</strong></p>
+          <p class="text-muted-c mb-4">University of Madras · 2014 – 2017</p>
+          <a href="files/Akhila_VG_CV.pdf" class="btn btn-wine w-100" target="_blank" rel="noopener">Download full CV (PDF)</a>
+        </div>
       </aside>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="section contact">
-    <p class="kicker">04 · Contact</p>
-    <h2>Let's talk maps.</h2>
-    <p>Open to GIS, cartography and geospatial development roles.</p>
-    <div class="hero-links">
-      <a class="btn primary" href="mailto:akhilareddyvg@gmail.com">akhilareddyvg@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/akhila-reddy1425" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/Akhilavg1425" target="_blank" rel="noopener">GitHub</a>
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section section-alt text-center">
+  <div class="container">
+    <p class="section-label justify-content-center">Get in touch</p>
+    <h2 class="section-title">Let's <em>connect</em></h2>
+    <p class="section-sub mx-auto">I'm looking for GIS analyst, geospatial data scientist, and remote sensing roles.</p>
+    <div class="row g-3 justify-content-center">
+      <div class="col-sm-6 col-lg-3"><a class="contact-card" href="mailto:akhilareddyvg@gmail.com"><span class="cc-label">Email</span><span class="cc-val">akhilareddyvg@gmail.com</span></a></div>
+      <div class="col-sm-6 col-lg-3"><a class="contact-card" href="mailto:vattalurigang@wisc.edu"><span class="cc-label">University email</span><span class="cc-val">vattalurigang@wisc.edu</span></a></div>
+      <div class="col-sm-6 col-lg-3"><a class="contact-card" href="https://www.linkedin.com/in/akhila-reddy1425" target="_blank" rel="noopener"><span class="cc-label">LinkedIn</span><span class="cc-val">akhila-reddy1425</span></a></div>
+      <div class="col-sm-6 col-lg-3"><a class="contact-card" href="https://github.com/Akhilavg1425" target="_blank" rel="noopener"><span class="cc-label">GitHub</span><span class="cc-val">Akhilavg1425</span></a></div>
     </div>
-  </section>
+  </div>
+</section>
 </main>
 
-<footer class="foot">
-  <p>© 2026 Akhila Vattaluri Gangireddigari · Madison, WI</p>
-  <p>Built with HTML, CSS and Leaflet · Basemap © OpenStreetMap contributors © CARTO</p>
+<footer class="footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© <span id="year">2026</span> Akhila Vattaluri Gangireddigari</span>
+    <span>Built with Bootstrap · Hosted on GitHub Pages</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
 </footer>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
-<script src="assets/js/main.js" defer></script>
+<!-- ================= PROJECT MODAL ================= -->
+<div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title" id="projectModalTitle">Project</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="projectModalBody"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PROJECT DETAILS =================
+     Each template fills the modal; data-iframe is the live page shown in the preview. -->
+<template id="details-ash">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/eab-canopy-heat-madison/">Losing the Ash: Did Tree Removal Warm Madison?</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="Losing the Ash: Did Tree Removal Warm Madison? live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>Emerald ash borer reached Madison in 2013, and the City removed thousands of street ash trees unevenly across neighborhoods. I used four July Landsat 8/9 surface temperature scenes and four street tree inventories (2016 to 2025) to test whether places that lost more ash or canopy warmed more than the rest of the city. Ash loss alone did not (t = 0.28, p = 0.78). Net street-canopy loss did: about 0.20 °C of relative warming per percentage point lost (95% CI 0.13 to 0.27), and a spatial lag model kept the effect at 0.23 °C. The design shows association, not cause.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>R (terra, sf, spdep, spatialreg, ranger), Welch t-test, first-difference OLS, spatial lag and error models, GWR, random forest with spatial-block CV, USGS Landsat, City of Madison Urban Forestry</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/eab-canopy-heat-madison/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/eab-canopy-heat-madison" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-geoai">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/geoai-urban-equity/">GeoAI Urban Equity Analyzer</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="GeoAI Urban Equity Analyzer live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>Do AI scores that rate neighborhoods from street photos measure real conditions, or wealth and race? The pipeline samples points along the OSM road network, pulls nearby Mapillary images, extracts Segformer pixel fractions into a Neighborhood Quality Index, and compares AI perception scores with ACS income, race, education and a crime-based safety measure. The notebook runs in demonstration mode on simulated scores (n = 8 neighborhoods), so results illustrate the method rather than findings about Madison. Team project with Aradhya Gupta, Geography 573.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>Python, GeoPandas, OSMnx, Mapillary API, Segformer, SciPy, statsmodels, PySAL, Folium, Leaflet</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/geoai-urban-equity/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/geoai-urban-equity" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-coast">
+  <h2 data-title data-iframe="https://storymaps.arcgis.com/stories/9032782d783f4d88add73c72576cb456">The Coastline Is Moving</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="The Coastline Is Moving live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>A three-act ArcGIS StoryMap on sea level rise in Miami-Dade. It steps through NOAA inundation scenarios (0.5, 2 and 4 ft), maps where residents live with a dot-density layer, and then crosses 2020 to 2024 tract growth with the share of land flooded at 2 ft in a bivariate, value-by-alpha map. Edgewater is building into the risk (about 82% of its land floods at 2 ft), while Miami Beach has spent about $500 million to adapt. The story ends with three planning paths and the risk of climate gentrification.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>ArcGIS Pro (Tabulate Intersection, StatePlane Florida East), ArcGIS StoryMaps, NOAA Office for Coastal Management, 2020 Census, ACS 2020-2024. Geography 572, UW-Madison.</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://storymaps.arcgis.com/stories/9032782d783f4d88add73c72576cb456" target="_blank" rel="noopener">Open StoryMap ↗</a></div></div>
+  </div>
+</template>
+<template id="details-cyano">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/cyanotype/">Cyanotype: A Basemap Printed in Sunlight</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="Cyanotype: A Basemap Printed in Sunlight live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>A cyanotype records light: paper coated with iron salts turns Prussian blue where the sun hits it, and anything laid on top stays white. I treated the basemap the same way. Land is the exposed sheet, water is the darkest exposure, and mapped features print in white or pale blue. With only one hue, all contrast comes from value, line weight and texture. The scrolling explainer walks through the inspiration board, design notes and zoom-level mockups before the live map.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>Mapbox Studio, Mapbox GL JS, custom textures, ScrollMap. Geography 572 Lab 3, UW-Madison.</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/cyanotype/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/cyanotype" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-ghost">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/ghost-forest-analysis/ghost-forest-poster.pdf">Ghost Forest: Alligator River NWR, 2006-2024</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="Ghost Forest: Alligator River NWR, 2006-2024 live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>Ghost forests are stands of dead trees left behind as saltwater pushes inland. The poster maps tree mortality in four periods (2006-2010 to 2021-2024) over healthy forest and estuarine and riverine wetlands in Alligator River National Wildlife Refuge, North Carolina. A timeline links mortality pulses to Hurricanes Irene (2011) and Florence (2018), and NAIP photo insets show standing dead trees and marsh expansion.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>Global Forest Change (Hansen et al.), NC Wetlands Mapping Program, USDA NAIP imagery, NAD 1983</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/ghost-forest-analysis/ghost-forest-poster.pdf" target="_blank" rel="noopener">Open poster ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/ghost-forest-analysis" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-tech">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/Tech-vitality-map/">Tech Vitality Index</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="Tech Vitality Index live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>An interactive choropleth of five measures across 60 U.S. counties: median income, bachelor&#x27;s degree share, tech employment, broadband access and unemployment. Users switch the mapped variable, zoom and pan the map, pin a county, and watch a linked top-20 bar chart re-rank.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>D3.js v7, TopoJSON (us-atlas), ACS 2022, BLS QCEW and LAUS, FCC broadband data</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/Tech-vitality-map/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/Tech-vitality-map" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-quake">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/earthquake-dashboard/">Global Earthquake Monitor</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="Global Earthquake Monitor live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>Every page load pulls the past 30 days of M2.5+ earthquakes from the USGS event service. Users filter by magnitude and depth, switch between proportional markers, a heatmap and clusters, overlay tectonic plate boundaries (Bird 2003), and play the month back day by day while summary statistics and charts update.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>Leaflet 1.9, Leaflet.heat, Leaflet.markercluster, Chart.js, USGS FDSN event service, PB2002 plate boundaries</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/earthquake-dashboard/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/earthquake-dashboard" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-fire">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/burning-earth/">Burning Earth: The Wildfire Crisis</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="Burning Earth: The Wildfire Crisis live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>A scrollytelling story about 2023, the worst wildfire year on record. A world choropleth switches between wildfire risk, temperature change and burned area, and the scroll steps through burned area by continent, regional case studies (Canada, the Amazon, southern Europe) and the link to rising temperatures.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>D3.js v7, TopoJSON (world-atlas), HTML/CSS/JS</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/burning-earth/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/burning-earth" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-plastic">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/Plastic-Planet/">Plastic Planet: Ocean Pollution</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="Plastic Planet: Ocean Pollution live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>Where does plastic waste end up? The world choropleth switches between mismanaged waste, per-capita waste, an ocean risk index and recycling rate. A ranking lists the countries with the most mismanaged waste, and a bubble chart compares waste generated with recycling rate.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>D3.js v7, TopoJSON, Our World in Data, Jambeck et al. (2015), OECD Global Plastics Outlook (2022)</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/Plastic-Planet/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/Plastic-Planet" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+<template id="details-astro">
+  <h2 data-title data-iframe="https://akhilavg1425.github.io/astrojourneys-giant-leaps/">AstroJourneys: Giant Leaps</h2>
+  <div class="ratio ratio-16x9 mb-4 modal-media"><iframe title="AstroJourneys: Giant Leaps live preview" loading="lazy"></iframe></div>
+  <div class="row g-4">
+    <div class="col-lg-8"><h3 class="detail-head">About</h3><p>A timeline of 12 milestones, from NASA&#x27;s founding to Artemis II, which passed Apollo 13&#x27;s distance record in April 2026. Each step redraws a map of NASA centers and astronaut birthplaces on an Albers equal-area projection written from scratch, and a log-scale tracker compares each mission&#x27;s distance from Earth. Built as a team final project; this is my revised version.</p></div>
+    <div class="col-lg-4"><h3 class="detail-head">Data &amp; tools</h3><p>Vanilla JavaScript, SVG, hand-coded Albers equal-area conic projection</p><div class="d-flex flex-wrap gap-2"><a class="btn btn-wine btn-sm" href="https://akhilavg1425.github.io/astrojourneys-giant-leaps/" target="_blank" rel="noopener">Open live site ↗</a> <a class="btn btn-outline-wine btn-sm" href="https://github.com/Akhilavg1425/astrojourneys-giant-leaps" target="_blank" rel="noopener">View code</a></div></div>
+  </div>
+</template>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
